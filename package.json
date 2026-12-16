@@ -1,0 +1,19 @@
+{
+  "name": "voidnames",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.6"
+  },
+  "scripts": {
+    "start": "node --env-file=.env server/index.mjs",
+    "dev": "node --env-file=.env --watch server/index.mjs",
+    "migrate": "node --env-file=.env scripts/migrate.mjs",
+    "bot": "node --env-file=bot/.env bot/index.mjs"
+  },
+  "dependencies": {
+    "express": "^4.22.3",
+    "libsql": "^0.5.29"
+  }
+}
